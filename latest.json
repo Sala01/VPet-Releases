@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 96,
-    "versionName": "1.0.2",
+    "versionCode": 97,
+    "versionName": "1.0.3",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "1a14c53c73470c8bae9eaea7356d3a50b775c3229c27fb4a8ad33eca13602a83",
-    "notes": "New: equipment for your Digimon (weapon, armor, shield, shoes, helmet), potential with Glitches (up to 3 lines per piece, Rare to Legendary), merge Digi-Beetle parts, sell all of it in shops, Domains and Digi-Beetle in the menu, a portal icon with the time left, and Digimon that run and train on the farm. Requires Android 13 or newer."
+    "sha256": "e9cd950d678a1763f103ce09ca53c29a73237c38aae8f26eae8372432c2a39d6",
+    "notes": "New: your whole team fights in Domains, foes scale with level, the Digi-Beetle walks diagonally with a joystick, floating text for damage and drops, Mods and Mod Glitches, chest drops by hand tier. Shops: goods of others stay 24 hours. Training x3. PvP: fewer trophies near the end of the day, rising ticket price. Bracelets: a step-by-step wizard and clear errors. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 61,
@@ -14,8 +14,8 @@
     "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
   },
   "phoneStore": {
-    "versionCode": 96,
-    "versionName": "1.0.2",
-    "notes": "New: equipment for your Digimon (weapon, armor, shield, shoes, helmet), potential with Glitches (up to 3 lines per piece, Rare to Legendary), merge Digi-Beetle parts, sell all of it in shops, Domains and Digi-Beetle in the menu, a portal icon with the time left, and Digimon that run and train on the farm. Requires Android 13 or newer."
+    "versionCode": 97,
+    "versionName": "1.0.3",
+    "notes": "New: your whole team fights in Domains, foes scale with level, the Digi-Beetle walks diagonally with a joystick, floating text for damage and drops, Mods and Mod Glitches, chest drops by hand tier. Shops: goods of others stay 24 hours. Training x3. PvP: fewer trophies near the end of the day, rising ticket price. Bracelets: a step-by-step wizard and clear errors. Requires Android 13 or newer."
   }
 }
