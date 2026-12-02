@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 98,
-    "versionName": "1.0.4",
+    "versionCode": 99,
+    "versionName": "1.0.5",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "e4a772cf2f095b174ff64e5d66932547e66905361e6b608a1f16609bf9557d1c",
-    "notes": "New: sell in other players' shops from the shop list, the owner of a Hack Room chooses its DIM cards, the server boost is now an item you use within 24 h, Domain bosses always bring 3, classic interface gets Equipment and properties, Mega+ labels fixed. Requires Android 13 or newer."
+    "sha256": "ed0f28d76efa121dd76456f02f81dfde43e1b7eb750f3deebd00ac9a2035c44d",
+    "notes": "New: Christmas event The Frozen Bells (fight Piedmon twice a day), snowy village, business managers, redesigned shops, fixed-stat equipment, role seals, fairer PvP, PvP team wording. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 61,
@@ -14,8 +14,8 @@
     "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
   },
   "phoneStore": {
-    "versionCode": 98,
-    "versionName": "1.0.4",
-    "notes": "New: sell in other players' shops from the shop list, the owner of a Hack Room chooses its DIM cards, the server boost is now an item you use within 24 h, Domain bosses always bring 3, classic interface gets Equipment and properties, Mega+ labels fixed. Requires Android 13 or newer."
+    "versionCode": 99,
+    "versionName": "1.0.5",
+    "notes": "New: Christmas event The Frozen Bells (fight Piedmon twice a day), snowy village, business managers, redesigned shops, fixed-stat equipment, role seals, fairer PvP, PvP team wording. Requires Android 13 or newer."
   }
 }
