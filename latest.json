@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 102,
-    "versionName": "1.1.0",
+    "versionCode": 103,
+    "versionName": "1.1.1",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "5ab4974e8c0932a437ac1b6e9d5068c076e3a56d010eaf9ad04ccc0fddc890eb",
-    "notes": "New wild world: 23 zones in 8 biomes and 3 new cities with bosses, guilds, friends and chat, domain pause, shop history and average prices, scans up to 1000%, Devices and keys in Settings. Requires Android 13 or newer."
+    "sha256": "670a90421a02e5d34442f77945677f31adf12c55f2756167fcd67a82e9f1c50d",
+    "notes": "Animated world with biome weather, a new teleport portal, storage and conversions (Game Storage and VB Storage), guild rename and guild battles, HP and DNA changes, fixes. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 61,
@@ -14,8 +14,8 @@
     "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
   },
   "phoneStore": {
-    "versionCode": 102,
-    "versionName": "1.1.0",
-    "notes": "New wild world: 23 zones in 8 biomes and 3 new cities with bosses, guilds, friends and chat, domain pause, shop history and average prices, scans up to 1000%, Devices and keys in Settings. Requires Android 13 or newer."
+    "versionCode": 103,
+    "versionName": "1.1.1",
+    "notes": "Animated world with biome weather, a new teleport portal, storage and conversions (Game Storage and VB Storage), guild rename and guild battles, HP and DNA changes, fixes. Requires Android 13 or newer."
   }
 }
