@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 104,
-    "versionName": "1.2.0",
+    "versionCode": 105,
+    "versionName": "1.2.1",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "cfaf5ed7db91826841c733a1243582a1045d19b4463709e63213bf9bbe5429c7",
-    "notes": "Equipment sets with auras, daily set dungeons reached through portals in the world, a Portals window, and a new evolution animation with music. Requires Android 13 or newer."
+    "sha256": "7f1b5c92429d35745f64959e247714f8edc6e9c2de81922e980652146beac7ec",
+    "notes": "Fix: the Portals button no longer closes the app. A card-based Portals window for the maps you registered, and small chips for fight messages. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 61,
@@ -14,8 +14,8 @@
     "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
   },
   "phoneStore": {
-    "versionCode": 104,
-    "versionName": "1.2.0",
-    "notes": "Equipment sets with auras, daily set dungeons reached through portals in the world, a Portals window, and a new evolution animation with music. Requires Android 13 or newer."
+    "versionCode": 105,
+    "versionName": "1.2.1",
+    "notes": "Fix: the Portals button no longer closes the app. A card-based Portals window for the maps you registered, and small chips for fight messages. Requires Android 13 or newer."
   }
 }
