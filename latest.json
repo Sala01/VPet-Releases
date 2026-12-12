@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 106,
-    "versionName": "1.2.2",
+    "versionCode": 107,
+    "versionName": "1.2.3",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "ab8a2faae23ce5bf28a174f07350af370f19ac65eb2b78a1fbbd16d5996f03fa",
-    "notes": "Bosses now walk to the city for 24 hours instead of destroying it at once, and guilds send defenders against them. Requires Android 13 or newer."
+    "sha256": "cc0383ca6e387914d1dec749bfa0ead3e94a6a79ebf78c14965f3e540757689e",
+    "notes": "Every guild member can put a Digimon in defense: it hits the boss every hour and earns experience, coins and cubes even if it loses. The guild that hurts the boss most wins a 1-hour boost item. The guild screen was redone. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 61,
@@ -14,8 +14,8 @@
     "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
   },
   "phoneStore": {
-    "versionCode": 106,
-    "versionName": "1.2.2",
+    "versionCode": 107,
+    "versionName": "1.2.3",
     "notes": "Bosses now walk to the city for 24 hours instead of destroying it at once, and guilds send defenders against them. Requires Android 13 or newer."
   }
 }
