@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 105,
-    "versionName": "1.2.1",
+    "versionCode": 106,
+    "versionName": "1.2.2",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "7f1b5c92429d35745f64959e247714f8edc6e9c2de81922e980652146beac7ec",
-    "notes": "Fix: the Portals button no longer closes the app. A card-based Portals window for the maps you registered, and small chips for fight messages. Requires Android 13 or newer."
+    "sha256": "ab8a2faae23ce5bf28a174f07350af370f19ac65eb2b78a1fbbd16d5996f03fa",
+    "notes": "Bosses now walk to the city for 24 hours instead of destroying it at once, and guilds send defenders against them. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 61,
@@ -14,8 +14,8 @@
     "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
   },
   "phoneStore": {
-    "versionCode": 105,
-    "versionName": "1.2.1",
-    "notes": "Fix: the Portals button no longer closes the app. A card-based Portals window for the maps you registered, and small chips for fight messages. Requires Android 13 or newer."
+    "versionCode": 106,
+    "versionName": "1.2.2",
+    "notes": "Bosses now walk to the city for 24 hours instead of destroying it at once, and guilds send defenders against them. Requires Android 13 or newer."
   }
 }
