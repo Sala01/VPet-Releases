@@ -16,6 +16,6 @@
   "phoneStore": {
     "versionCode": 107,
     "versionName": "1.2.3",
-    "notes": "Bosses now walk to the city for 24 hours instead of destroying it at once, and guilds send defenders against them. Requires Android 13 or newer."
+    "notes": "Every guild member can put a Digimon in defense: it hits the boss every hour and earns experience, coins and cubes even if it loses. The guild that hurts the boss most wins a 1-hour boost item. The guild screen was redone. Requires Android 13 or newer."
   }
 }
