@@ -7,11 +7,11 @@
     "notes": "Every guild member can put a Digimon in defense: it hits the boss every hour and earns experience, coins and cubes even if it loses. The guild that hurts the boss most wins a 1-hour boost item. The guild screen was redone. Requires Android 13 or newer."
   },
   "watch": {
-    "versionCode": 61,
-    "versionName": "0.4.18",
+    "versionCode": 62,
+    "versionName": "0.4.19",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetWear-reloj.apk",
-    "sha256": "04d1bc11ec48c7a4500cab012c7c00abbee0779b5719cce3b36eea0bda80e218",
-    "notes": "Fix: the steps of an adventure count again. The walk could stay at 0 / 1000 while encounters kept coming, because it used a rough accelerometer guess if you started it right after opening the app. It now always uses the step counter of the watch."
+    "sha256": "c049015a068e270a30f208a4280e1ea7b0cc09eeaa88c593db5361100935806f",
+    "notes": "Team of up to 3 Digimon on the watch, Dojo with fight animation and ranking, evolve from the watch with the phone animation, care (feed, clean, pet), training guide, and steps count right after the first install."
   },
   "phoneStore": {
     "versionCode": 107,
