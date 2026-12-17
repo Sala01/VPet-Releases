@@ -1,21 +1,21 @@
 {
   "phone": {
-    "versionCode": 107,
-    "versionName": "1.2.3",
+    "versionCode": 108,
+    "versionName": "1.2.4",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "cc0383ca6e387914d1dec749bfa0ead3e94a6a79ebf78c14965f3e540757689e",
-    "notes": "Every guild member can put a Digimon in defense: it hits the boss every hour and earns experience, coins and cubes even if it loses. The guild that hurts the boss most wins a 1-hour boost item. The guild screen was redone. Requires Android 13 or newer."
+    "sha256": "39bb0e1953604f5dd1e0c4866ef424dce2fdd7d9d1e770faad13197db0c5c08b",
+    "notes": "Cooking: gather ingredients, cook stews and feed your Digimon. Care for the Digimon on your watch. Guild HQ with member houses and a guild GIM. A countdown warns you before the server restarts. Requires Android 13 or newer."
   },
   "watch": {
-    "versionCode": 63,
-    "versionName": "0.4.20",
+    "versionCode": 64,
+    "versionName": "0.4.21",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetWear-reloj.apk",
-    "sha256": "2a9080b38ce6d75c94fe6b44b3399f1d0758a9730894aebe9817db06a11cd50b",
-    "notes": "The Updates screen has a SEARCH button to look for a new version again. Also: team of up to 3 Digimon, Dojo, care, evolutions from the watch and a training guide (0.4.19)."
+    "sha256": "e1ba2c36267c6f72c1812b1e2a2460f6106d7d2e60f3dd1b3f45fd82cf5273ef",
+    "notes": "Care for your Digimon like a virtual pet: tap it to feed, clean, heal, pet or turn off the light. It can get sick and die if neglected. Feed it the stews you cook."
   },
   "phoneStore": {
-    "versionCode": 107,
-    "versionName": "1.2.3",
-    "notes": "Every guild member can put a Digimon in defense: it hits the boss every hour and earns experience, coins and cubes even if it loses. The guild that hurts the boss most wins a 1-hour boost item. The guild screen was redone. Requires Android 13 or newer."
+    "versionCode": 108,
+    "versionName": "1.2.4",
+    "notes": "Cooking: gather ingredients, cook stews and feed your Digimon. Care for the Digimon on your watch. Guild HQ with member houses and a guild GIM. A countdown warns you before the server restarts. Requires Android 13 or newer."
   }
 }
