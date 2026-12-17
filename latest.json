@@ -7,11 +7,11 @@
     "notes": "Cooking: gather ingredients, cook stews and feed your Digimon. Care for the Digimon on your watch. Guild HQ with member houses and a guild GIM. A countdown warns you before the server restarts. Requires Android 13 or newer."
   },
   "watch": {
-    "versionCode": 64,
-    "versionName": "0.4.21",
+    "versionCode": 65,
+    "versionName": "0.4.22",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetWear-reloj.apk",
-    "sha256": "e1ba2c36267c6f72c1812b1e2a2460f6106d7d2e60f3dd1b3f45fd82cf5273ef",
-    "notes": "Care for your Digimon like a virtual pet: tap it to feed, clean, heal, pet or turn off the light. It can get sick and die if neglected. Feed it the stews you cook."
+    "sha256": "ae0be1e2251915aa1e1ff73fe0195175d3f0c610655f4ed40474574e483d41c6",
+    "notes": "Fixes the app closing as soon as it opened. Care for your Digimon like a virtual pet: tap it to feed, clean, heal, pet or turn off the light. It can get sick and die if neglected. Feed it the stews you cook."
   },
   "phoneStore": {
     "versionCode": 108,
