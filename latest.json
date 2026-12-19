@@ -1,21 +1,21 @@
 {
   "phone": {
-    "versionCode": 108,
-    "versionName": "1.2.4",
+    "versionCode": 109,
+    "versionName": "1.2.5",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "39bb0e1953604f5dd1e0c4866ef424dce2fdd7d9d1e770faad13197db0c5c08b",
-    "notes": "Cooking: gather ingredients, cook stews and feed your Digimon. Care for the Digimon on your watch. Guild HQ with member houses and a guild GIM. A countdown warns you before the server restarts. Requires Android 13 or newer."
+    "sha256": "8e0b21fd70e3e92af094d0f873db7100de6ae4b409495b388c3eedaaa198b6cf",
+    "notes": "Dojo redesigned. Ingredients listed in the drops of results. The map shows the real art of each place with pulsing Domain and set dungeon markers. Requires Android 13 or newer."
   },
   "watch": {
-    "versionCode": 65,
-    "versionName": "0.4.22",
+    "versionCode": 66,
+    "versionName": "0.4.23",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetWear-reloj.apk",
-    "sha256": "ae0be1e2251915aa1e1ff73fe0195175d3f0c610655f4ed40474574e483d41c6",
-    "notes": "Fixes the app closing as soon as it opened. Care for your Digimon like a virtual pet: tap it to feed, clean, heal, pet or turn off the light. It can get sick and die if neglected. Feed it the stews you cook."
+    "sha256": "5da10519c1d7e3d4d117835192813534a571abb6667060e35a3ba3eb30e79503",
+    "notes": "Care icons redrawn as pixel art: new buttons, hearts, stars and status icons. Complications keep updating after the screen turns on."
   },
   "phoneStore": {
-    "versionCode": 108,
-    "versionName": "1.2.4",
-    "notes": "Cooking: gather ingredients, cook stews and feed your Digimon. Care for the Digimon on your watch. Guild HQ with member houses and a guild GIM. A countdown warns you before the server restarts. Requires Android 13 or newer."
+    "versionCode": 109,
+    "versionName": "1.2.5",
+    "notes": "Dojo redesigned. Ingredients listed in the drops of results. The map shows the real art of each place with pulsing Domain and set dungeon markers. Requires Android 13 or newer."
   }
 }
