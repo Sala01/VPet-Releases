@@ -7,11 +7,11 @@
     "notes": "Workshop and gathering: craft furniture from wood, stone and plants. Trips for resting Digimon. Private chat messages and guild invites. New snow, beach and oasis farms. Requires Android 13 or newer."
   },
   "watch": {
-    "versionCode": 66,
-    "versionName": "0.4.23",
+    "versionCode": 67,
+    "versionName": "0.4.24",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetWear-reloj.apk",
-    "sha256": "5da10519c1d7e3d4d117835192813534a571abb6667060e35a3ba3eb30e79503",
-    "notes": "Care icons redrawn as pixel art: new buttons, hearts, stars and status icons. Complications keep updating after the screen turns on."
+    "sha256": "31d4422ba760f06cd36e0e804ffc4dd73bca438349d631757dfc435ff37a09f3",
+    "notes": "Explore mode, care alarms every 15 minutes, complications refresh every 5 minutes, dead or recalled Digimon leave the watch, adventure crash fixed."
   },
   "phoneStore": {
     "versionCode": 110,
