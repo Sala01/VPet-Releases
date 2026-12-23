@@ -1,10 +1,10 @@
 {
   "phone": {
-    "versionCode": 109,
-    "versionName": "1.2.5",
+    "versionCode": 110,
+    "versionName": "1.2.6",
     "url": "https://github.com/Sala01/VPet-Releases/releases/latest/download/VPetFarm-telefono.apk",
-    "sha256": "8e0b21fd70e3e92af094d0f873db7100de6ae4b409495b388c3eedaaa198b6cf",
-    "notes": "Dojo redesigned. Ingredients listed in the drops of results. The map shows the real art of each place with pulsing Domain and set dungeon markers. Requires Android 13 or newer."
+    "sha256": "cf2327c049c59bcc2936ef3f18d153958e72fa98dda19d604fbce1bec3f62931",
+    "notes": "Workshop and gathering: craft furniture from wood, stone and plants. Trips for resting Digimon. Private chat messages and guild invites. New snow, beach and oasis farms. Requires Android 13 or newer."
   },
   "watch": {
     "versionCode": 66,
@@ -14,8 +14,8 @@
     "notes": "Care icons redrawn as pixel art: new buttons, hearts, stars and status icons. Complications keep updating after the screen turns on."
   },
   "phoneStore": {
-    "versionCode": 109,
-    "versionName": "1.2.5",
-    "notes": "Dojo redesigned. Ingredients listed in the drops of results. The map shows the real art of each place with pulsing Domain and set dungeon markers. Requires Android 13 or newer."
+    "versionCode": 110,
+    "versionName": "1.2.6",
+    "notes": "Workshop and gathering: craft furniture from wood, stone and plants. Trips for resting Digimon. Private chat messages and guild invites. New snow, beach and oasis farms. Requires Android 13 or newer."
   }
 }
